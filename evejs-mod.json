@@ -1,0 +1,46 @@
+{
+  "author": {
+    "id": "au-mwxotp20bv4k",
+    "keyId": "87dd14afef14",
+    "name": "廻"
+  },
+  "category": "玩法",
+  "changelog": "首次市场发布",
+  "conflicts": [],
+  "delisted": false,
+  "description": "放飞铁骑，点一下 HUD 即可自动索敌、分火、集火和返航。支持原版铁骑，搭配影印铁骑工坊还能自动维修、干扰、采矿，并按战况和采矿进度管理堡垒与工业核心。随时手动接管，关闭自动时保留当前行动和装备状态。",
+  "displayName": "铁骑舰载机自动战斗",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.4.0/fighter-auto-engage-2.4.0.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.2"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "fighter-auto-engage",
+  "publishedAt": "2026-12-13",
+  "readme": [
+    "放飞铁骑，点击「铁骑 手动」切到自动。中队会自行寻找附近的 NPC，分头清理小船，遇到大目标再按火力和剩余血量决定是否集火。失去目标后返回母舰附近环绕，母舰进入跃迁时优先尝试加速回收。",
+    "装有「影印铁骑工坊」时，还可以让后勤中队照顾友舰、让掠夺舰就位后开堡垒，或让矿队自动锁矿、开采并管理工业核心。你可以随时给某支中队下令，其他中队继续自己的任务。关闭自动时，当前行动和装备状态会保留。",
+    "适用 EveJS 261130.2。原版铁骑可独立使用，影印功能按 ship-fighter-conversion 0.1.14 适配。",
+    "[装备手册与实测数据](EQUIPMENT.md) · [兼容维护说明](MAINTENANCE.md)",
+    "> **出航提醒**　每次登录默认手动。自动模式会主动攻击合格 NPC，矿队还会占用母舰锁定槽。剧情任务或中立目标混杂时，建议先手动确认。"
+  ],
+  "repo": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage",
+  "requiresRestart": true,
+  "sha256": "786fd467fb80b8d85580b352af78b29f25d2b6378fcc1cdcfde45ed1da7aa794",
+  "sizeBytes": 48190,
+  "tags": [
+    "铁骑舰载机",
+    "自动战斗",
+    "采矿",
+    "影印铁骑工坊"
+  ],
+  "version": "2.4.0"
+}
