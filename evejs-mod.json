@@ -5,16 +5,16 @@
     "name": "廻"
   },
   "category": "玩法",
-  "changelog": "1.原版和影印中队都能在装甲或结构过低时自动加速回管。点击 HUD 旁的「设置」可开关撤退，分别选择七档阈值。HUD 会短暂显示管号、撤退原因和替补结果。回管后优先从挂舱调入同型健康铁骑并从原管发射。没有可用替补时，玩家仍可让受损中队带伤出击，同一队不会反复触发低血召回。新增 `.fae retreat` 系列指令。\n2.调整特殊情况下的索敌逻辑。当友军清怪很快时，铁骑会在索敌时跳过已被击毁或离场的目标，优先转向射程内的敌人。失去主目标后的 2 秒内，每隔约 0.25 秒重新评估一次。旧目标的失败重试不再拖住新目标，装备仍遵守原有周期和冷却。",
+  "changelog": "",
   "conflicts": [],
   "delisted": false,
-  "description": "点击 HUD 按钮开关铁骑舰载机的自动战斗模式，可自动索敌、分火、集火和返航。可分别设置装甲与结构撤退线，受损中队回管后优先由同型健康中队接替。支持原版铁骑，搭配影印铁骑工坊还能自动维修、干扰、采矿，并按战况和采矿进度管理堡垒与工业核心。随时手动接管，关闭自动时保留当前行动和装备状态。",
+  "description": "点击 HUD 按钮开关铁骑舰载机的自动战斗模式，可自动索敌、分火、集火和返航。可分别设置装甲与结构撤退线，受损中队回管后优先由同型健康中队接替。支持原版铁骑，搭配影印铁骑工坊还能自动维修、干扰、采矿，并按战况和采矿进度管理堡垒、会战与工业核心，协调枪骑兵无畏舰发射干扰长枪。随时手动接管，关闭自动时保留当前行动和装备状态。",
   "displayName": "铁骑舰载机自动战斗",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.5.1/fighter-auto-engage-2.5.1.zip"
+      "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.6.0/fighter-auto-engage-2.6.0.zip"
     }
   ],
   "evejsVersions": [
@@ -24,23 +24,23 @@
   "highlights": [],
   "history": [],
   "id": "fighter-auto-engage",
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-16",
   "readme": [
     "放飞铁骑，点击「铁骑 手动」切到自动。中队会自行寻找附近的 NPC，分头清理小船，遇到大目标再按火力和剩余血量决定是否集火。失去目标后返回母舰附近环绕，母舰进入跃迁时优先尝试加速回收。",
     "装有「影印铁骑工坊」时，还可以让后勤中队照顾友舰、让掠夺舰就位后开堡垒，或让矿队自动锁矿、开采并管理工业核心。你可以随时给某支中队下令，其他中队继续自己的任务。关闭自动时，当前行动和装备状态会保留。",
-    "适用 EveJS 261130.2。原版铁骑可独立使用，影印功能按 ship-fighter-conversion 0.1.14 适配。",
+    "适用 EveJS 261130.2。原版铁骑可独立使用，影印功能按 ship-fighter-conversion 0.2.2 适配。",
     "[装备手册与实测数据](EQUIPMENT.md) · [兼容维护说明](MAINTENANCE.md)",
     "> **出航提醒**　每次登录默认手动。自动模式会主动攻击合格 NPC，矿队还会占用母舰锁定槽。剧情任务或中立目标混杂时，建议先手动确认。"
   ],
   "repo": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage",
   "requiresRestart": true,
-  "sha256": "9b615e93e7b308fe56c3ccaa039e54eccd2b3000d5d499a0af0da7459e5e337a",
-  "sizeBytes": 57607,
+  "sha256": "2bd349946f00f7ddb336cab8b316abb51f7b1e08d460a348875a71e1d35b5895",
+  "sizeBytes": 63071,
   "tags": [
     "铁骑舰载机",
     "自动战斗",
     "采矿",
     "影印铁骑工坊"
   ],
-  "version": "2.5.1"
+  "version": "2.6.0"
 }
